@@ -15,7 +15,7 @@ Security Information and Event Management is a tool used to
 
 **What's Microsoft Sentinel?**
 It's a cloud-native SIEM service running in Azure. That gives a leverage of up and running SIEM within minutes. 
-- can **collect** data across any virtual source. (has many integrations)
+- can **collect** data across any virtual source. (on-prem and cloud integrations)
 - **detect and investigate** quickly using in-built ML and MTI.
 - allows automate threat **response** using playbooks.
 ### setting up sentinel
