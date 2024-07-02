@@ -19,19 +19,22 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - **detect and investigate** quickly using in-built ML and MTI.
 - allows automate threat **response** using playbooks.
 
-### setting up sentinel
+### Setting up Sentinel
 * Azure tenant
   * subscription
     * resource group
       * workspace
         * sentinel
 
-### Data is 
-- ingested using **Data Connectors**
-- stored using **Log Analytics** (query using KQL)
-- visualized using **Workbooks** (dashboards)
+### Managing Data 
+- Log ingested using **Data Connectors**
+- Log stored using **Log Analytics** (query using KQL)
+- Log visualized using **Workbooks** (dashboards)
+- **Analytics** are rules in sentinel workspace, can enable analytics alerts (custom ones and ML generated)
+- **Hunting queries** used to query environment for potential bad items
+- **Notebooks** allows extensive advanced lookups and querying with Jupyter Notebooks
+- **Watchlists** Lists you can use to suppress items against rules (whitelist of users / IP's)
+- **Playbooks** Logic Apps for automated investigations, remediations, and response scenarios
 
 ![Source: Normalization and the Advanced Security Information Model (ASIM) | Microsoft Learn](https://learn.microsoft.com/en-us/azure/sentinel/media/normalization/asim-architecture.png)
 
-- Can enable Analytics alerts within MSentinel workspace (custom ones and ML generated). 
-- An incident is created for triggered alerts, that gives you map and its timeline.
