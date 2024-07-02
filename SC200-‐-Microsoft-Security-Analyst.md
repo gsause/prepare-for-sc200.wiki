@@ -18,9 +18,20 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - can **collect** data across any virtual source. (on-prem and cloud integrations)
 - **detect and investigate** quickly using in-built ML and MTI.
 - allows automate threat **response** using playbooks.
+
 ### setting up sentinel
 * Azure tenant
   * subscription
     * resource group
       * workspace
         * sentinel
+
+### Data is 
+- ingested using **Data Connectors**
+- stored using **Log Analytics** (query using KQL)
+- visualized using **Workbooks** (dashboards)
+
+![Source: Normalization and the Advanced Security Information Model (ASIM) | Microsoft Learn](https://learn.microsoft.com/en-us/azure/sentinel/media/normalization/asim-architecture.png)
+
+- Can enable Analytics alerts within MSentinel workspace (custom ones and ML generated). 
+- An incident is created for triggered alerts, that gives you map and its timeline.
