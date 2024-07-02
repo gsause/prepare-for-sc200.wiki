@@ -26,6 +26,8 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
       * workspace
         * sentinel
 
+![Source: Normalization and the Advanced Security Information Model (ASIM) | Microsoft Learn](https://learn.microsoft.com/en-us/azure/sentinel/media/normalization/asim-architecture.png)
+
 ### Managing Data 
 - Log ingested using **Data Connectors**
 - Log stored using **Log Analytics** (query using KQL)
@@ -36,5 +38,5 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - **Watchlists** Lists you can use to suppress items against rules (whitelist of users / IP's)
 - **Playbooks** Logic Apps for automated investigations, remediations, and response scenarios
 
-![Source: Normalization and the Advanced Security Information Model (ASIM) | Microsoft Learn](https://learn.microsoft.com/en-us/azure/sentinel/media/normalization/asim-architecture.png)
+
 
