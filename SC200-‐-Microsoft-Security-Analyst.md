@@ -9,12 +9,18 @@
 ## Microsoft Sentinel
 **What's SIEM?**
 Security Information and Event Management is a tool used to 
-- collect and analyze logs, (Log management)
-- perform correlations, (Visualization)
-- create alerts and incidents based on rules. (Incident Management)
+- collect and analyze logs, (Log ingest)
+- perform correlations, (Visualize)
+- create alerts and incidents based on rules.
 
 **What's Microsoft Sentinel?**
 It's a cloud-native SIEM service running in Azure. That gives a leverage of up and running SIEM within minutes. 
 - can **collect** data across any virtual source. (has many integrations)
 - **detect and investigate** quickly using in-built ML and MTI.
-- allows **automate threat response** using playbooks.
+- allows automate threat **response** using playbooks.
+### setting up sentinel
+* Azure tenant
+  * subscription
+    * resource group
+      * workspace
+        * sentinel
