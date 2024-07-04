@@ -32,9 +32,9 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 ### Managing Data 
 - Log ingested using **Data Connectors**
 - Log stored using **Log Analytics** (query using KQL)
-- Log visualized using **Workbooks** (dashboards)
+- Log visualized using **Workbooks** ([setting up dashboards](https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/azure-sentinel-workbooks-101-with-sample-workbook/ba-p/1409216#:~:text=In%20Azure%20Sentinel%2C%20Workbooks%20contain%20a%20large%20pool,based%20on%20the%20user%E2%80%99s%20vision%20and%20use%20case))
 - **Analytics** are rules in sentinel workspace, can enable analytics alerts (custom ones and ML generated)
-- ** Workspace** is a central space to view and manage all resources you create, kinda Homepage.
+- **Workspace** is a central space to view and manage all resources you create, kinda Homepage.
 - **Notebooks** allows extensive advanced lookups and querying in interactive environment using Jupyter Notebooks (2 libraries for API access: Kqlmagic and msticpy)
 - **Watchlists** lets you suppress items against rules (whitelist of users or IP's)
 - **Playbooks** are linked Logic Apps, triggered via automation rules when conditions are met on incidents. 
