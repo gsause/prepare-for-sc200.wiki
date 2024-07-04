@@ -26,6 +26,7 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
       * workspace
         * sentinel
 
+### Advanced Security Information Model (ASIM) is a layer that helps normalise logs from multiple sources.
 ![Source: Normalization and the Advanced Security Information Model (ASIM) | Microsoft Learn](https://learn.microsoft.com/en-us/azure/sentinel/media/normalization/asim-architecture.png)
 
 ### Managing Data 
@@ -33,10 +34,9 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - Log stored using **Log Analytics** (query using KQL)
 - Log visualized using **Workbooks** (dashboards)
 - **Analytics** are rules in sentinel workspace, can enable analytics alerts (custom ones and ML generated)
-- **Hunting queries** used to query environment for potential bad items
-- **Notebooks** allows extensive advanced lookups and querying with Jupyter Notebooks
+- **Notebooks** allows extensive advanced lookups and querying in interactive environment using Jupyter Notebooks
 - **Watchlists** Lists you can use to suppress items against rules (whitelist of users / IP's)
-- **Playbooks** Logic Apps for automated investigations, remediations, and response scenarios
+- **Playbooks** are linked Logic Apps, triggered via automation rules when conditions are met on incidents. 
 
 
 
