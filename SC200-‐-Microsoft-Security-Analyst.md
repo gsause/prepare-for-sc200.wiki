@@ -19,8 +19,7 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - **detect and investigate** quickly using in-built ML and MTI.
 - allows automate threat **response** using playbooks.
 
-### Setting up Sentinel
-[Sentinel setup flow](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Training/Azure-Sentinel-Training-Lab/Modules/Module-1-Setting-up-the-environment.md#exercise-1-the-azure-sentinel-workspace )
+### [Sentinel Setup Flow](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Training/Azure-Sentinel-Training-Lab/Modules/Module-1-Setting-up-the-environment.md#exercise-1-the-azure-sentinel-workspace )
 * Azure tenant
   * subscription
     * resource group
