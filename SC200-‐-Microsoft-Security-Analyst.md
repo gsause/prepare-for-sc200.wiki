@@ -20,12 +20,12 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - allows automate threat **response** using playbooks.
 
 ### Setting up Sentinel
+[Sentinel setup flow](https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Training/Azure-Sentinel-Training-Lab/Modules/Module-1-Setting-up-the-environment.md#exercise-1-the-azure-sentinel-workspace )
 * Azure tenant
   * subscription
     * resource group
       * workspace
         * sentinel
-https://github.com/Azure/Azure-Sentinel/blob/master/Solutions/Training/Azure-Sentinel-Training-Lab/Modules/Module-1-Setting-up-the-environment.md#exercise-1-the-azure-sentinel-workspace 
 
 ### Advanced Security Information Model (ASIM) is a layer that helps normalise logs from multiple sources.
 ![Source: Normalization and the Advanced Security Information Model (ASIM) | Microsoft Learn](https://learn.microsoft.com/en-us/azure/sentinel/media/normalization/asim-architecture.png)
