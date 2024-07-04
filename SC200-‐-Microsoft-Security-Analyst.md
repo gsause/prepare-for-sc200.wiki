@@ -34,9 +34,12 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - Log stored using **Log Analytics** (query using KQL)
 - Log visualized using **Workbooks** (dashboards)
 - **Analytics** are rules in sentinel workspace, can enable analytics alerts (custom ones and ML generated)
-- **Notebooks** allows extensive advanced lookups and querying in interactive environment using Jupyter Notebooks
+- **Notebooks** allows extensive advanced lookups and querying in interactive environment using Jupyter Notebooks (2 libraries for API access: Kqlmagic and msticpy)
 - **Watchlists** Lists you can use to suppress items against rules (whitelist of users / IP's)
 - **Playbooks** are linked Logic Apps, triggered via automation rules when conditions are met on incidents. 
+
+## KQL
+
 
 
 
