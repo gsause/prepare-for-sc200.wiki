@@ -36,7 +36,7 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - **Analytics** are rules in sentinel workspace, can enable analytics alerts (custom ones and ML generated)
 - **Workspace** is a central space to view and manage all resources you create, kinda Homepage.
 - **Notebooks** allows extensive advanced lookups and querying in interactive environment using Jupyter Notebooks (2 libraries for API access: Kqlmagic and msticpy)
-- **Watchlists** lets you suppress items against rules (whitelist of users or IP's)
+- **Watchlists** lets you suppress items against rules (whitelist of users or High value IP's)
 - **Playbooks** are linked Logic Apps, triggered via automation rules when conditions are met on incidents. 
 
 Azure roles grant access across all your Azure resources. They include Log Analytics workspaces and Microsoft Sentinel resources: **Owner, Contributor and Reader**
