@@ -52,6 +52,12 @@ Log Analytics roles grant access across all your Log Analytics workspaces: **Log
 | Microsoft Sentinel Contributor                           | No                       | Yes                                                                                               | Yes                                               | Yes                                                                                         |
 | Microsoft Sentinel Contributor and Logic App Contributor | Yes                      | Yes                                                                                               | Yes                                               | Yes                                                                                         |
 
+**Three Sentinel Log types:**
+![image](https://github.com/gsause/prepare-for-sc200/assets/56256359/1d12e3c1-14f0-4e22-8731-425b6d8ef103)
+- Analytics Logs are ideal for investigation and correlations. Alerts supported and standard ingestion costs.
+- Basic Logs supports specific data types have lowers costs, alerts are not supported and retention (max 8 days).
+- Archive Logs compliance storage up to 7 years, Search Jobs or Restore to get that to Analytics Logs.
+
 ## KQL
 
 
