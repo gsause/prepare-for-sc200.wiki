@@ -39,6 +39,19 @@ It's a cloud-native SIEM service running in Azure. That gives a leverage of up a
 - **Watchlists** lets you suppress items against rules (whitelist of users or IP's)
 - **Playbooks** are linked Logic Apps, triggered via automation rules when conditions are met on incidents. 
 
+Azure roles grant access across all your Azure resources. They include Log Analytics workspaces and Microsoft Sentinel resources: **Owner, Contributor and Reader**
+
+Log Analytics roles grant access across all your Log Analytics workspaces: **Log Analytics Contributor and Log Analytics Reader**
+
+### Microsoft Sentinel roles and allowed actions
+
+| Roles                                                    | Create and run playbooks | Create and edit workbooks, analytic rules, and other Microsoft Sentinel resources | Manage incidents such as dismissing and assigning | View data incidents, workbooks, and other Microsoft Sentinel resources |
+|----------------------------------------------------------|--------------------------|---------------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------------------------------------------------------------------------|
+| Microsoft Sentinel Reader                                | No                       | No                                                                                                | No                                                | Yes                                                                                         |
+| Microsoft Sentinel Responder                             | No                       | No                                                                                                | Yes                                               | Yes                                                                                         |
+| Microsoft Sentinel Contributor                           | No                       | Yes                                                                                               | Yes                                               | Yes                                                                                         |
+| Microsoft Sentinel Contributor and Logic App Contributor | Yes                      | Yes                                                                                               | Yes                                               | Yes                                                                                         |
+
 ## KQL
 
 
